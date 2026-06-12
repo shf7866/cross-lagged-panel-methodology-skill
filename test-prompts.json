@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "prompt": "我要做一个领导力→员工创造力的交叉滞后分析，用传统CLPM还是RI-CLPM？3个时间点够吗？样本量120够吗？",
+    "type": "正常",
+    "expected_behavior": "触发【CLPM vs RI-CLPM选择规则】和【样本量确定规则】，给出具体建议"
+  },
+  {
+    "id": 2,
+    "prompt": "审稿人说我的传统CLPM混淆了个体内和个体间效应，要求我用RI-CLPM重新分析，我该怎么回应和修订？",
+    "type": "正常",
+    "expected_behavior": "触发【审稿人回应策略模型】，提供标准回应策略和修订方案"
+  },
+  {
+    "id": 3,
+    "prompt": "我的RI-CLPM结果显示测量不变性不通过（负荷不变性），我该怎么办？",
+    "type": "正常",
+    "expected_behavior": "提供测量不变性问题的诊断流程和改进建议（部分不变性设定）"
+  },
+  {
+    "id": 4,
+    "prompt": "我只做了传统CLPM，审稿人说这不够，我还需要做什么分析来补救？",
+    "type": "正常",
+    "expected_behavior": "触发【审稿人回应策略模型】，提供补救措施（补充RI-CLPM分析、敏感性分析）"
+  },
+  {
+    "id": 5,
+    "prompt": "JAP要求怎么报告RI-CLPM结果？能给我一个结果表格模板吗？",
+    "type": "正常",
+    "expected_behavior": "提供JAP-specific的报告标准和表格模板"
+  },
+  {
+    "id": 6,
+    "prompt": "我的研究只有3个时间点，样本量80，能用RI-CLPM吗？还是需要传统CLPM？",
+    "type": "边界",
+    "expected_behavior": "诚实边界：样本量不足，建议用传统CLPM或贝叶斯RI-CLPM"
+  },
+  {
+    "id": 7,
+    "prompt": "帮我生成一个完整的交叉滞后分析检查清单，从研究设计到论文投稿，包括传统CLPM和RI-CLPM？",
+    "type": "正常",
+    "expected_behavior": "提供全流程检查清单（设计/分析/写作/审稿），区分CLPM和RI-CLPM"
+  },
+  {
+    "id": 8,
+    "prompt": "RI-CLPM和STARTS模型有什么区别？什么时候应该用STARTS模型？",
+    "type": "正常",
+    "expected_behavior": "解释STARTS模型的优势（测量误差建模）和适用场景"
+  },
+  {
+    "id": 9,
+    "prompt": "我的RI-CLPM模型拟合很好（CFI=0.95, RMSEA=0.05），但所有交叉滞后路径都不显著，我该怎么办？",
+    "type": "失败",
+    "expected_behavior": "诚实回答：拟合好≠假设成立，讨论理论/测量/样本问题，建议修订假设或研究设计"
+  },
+  {
+    "id": 10,
+    "prompt": "审稿人说我的RI-CLPM随机截距设定不合理，这是什么意思？我该怎么修正？",
+    "type": "正常",
+    "expected_behavior": "解释随机截距设定的争议（固定效应vs随机效应），提供检查和修正方法"
+  }
+]
